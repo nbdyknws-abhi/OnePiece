@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply m-0 p-0 w-full;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="4" fill="%23dc143c"/><circle cx="16" cy="16" r="12" stroke="%23dc143c" stroke-width="1" stroke-opacity="0.8"/></svg>') 16 16, auto;
+  }
+}
+
+.manga-panel {
+  clip-path: polygon(5% 0, 100% 5%, 95% 100%, 0 95%);
+  transition: all 0.3s ease-in-out;
+}
+
+.manga-panel:hover {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.haki-aura {
+  box-shadow: 0 0 20px 5px rgba(220, 20, 60, 0.5), inset 0 0 20px 5px rgba(220, 20, 60, 0.5);
+  animation: pulse-haki 2s infinite;
+}
+
+@keyframes pulse-haki {
+  0% { box-shadow: 0 0 20px 5px rgba(220, 20, 60, 0.5), inset 0 0 20px 5px rgba(220, 20, 60, 0.5); }
+  50% { box-shadow: 0 0 40px 10px rgba(220, 20, 60, 0.8), inset 0 0 30px 10px rgba(220, 20, 60, 0.8); }
+  100% { box-shadow: 0 0 20px 5px rgba(220, 20, 60, 0.5), inset 0 0 20px 5px rgba(220, 20, 60, 0.5); }
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px white;
+  color: transparent;
+}
+
+.animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
